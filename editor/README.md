@@ -29,6 +29,7 @@ The node vocabulary (kinds, ports, parameter ranges) comes from `sonicfusion_gra
 
 ## Behaviour worth knowing
 
+- **Node names.** Double-click a node's title to rename it. A named node uses the whole header for its name, with its ID and kind on a second line. Long names are shortened in the middle so their last word stays visible, which keeps names like "LFO for bass A" and "LFO for bass B" apart. The tooltip and the probe panel show the full name.
 - **Applying is a hard cut.** The new circuit starts at the next 1024-frame block with fresh filter state. The previous circuit keeps playing until then, and keeps playing if the engine rejects an edit.
 - **Drafts may be invalid.** Errors appear on the nodes and in the status bar, and nothing is submitted until the current draft has been checked and has no errors. Auto-apply submits valid drafts 350 ms after edits settle.
 - **Nodes that don't reach the output only warn.** They aren't played, so their problems don't block applying. Wires the engine wouldn't use (for example out of the output node) are ignored with a warning.

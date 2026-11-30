@@ -181,8 +181,7 @@ function NodeViewImpl({ data, selected }: NodeProps<SfNode>) {
     <div className={className}>
       <div className="sf-node-header">
         <KindIcon kind={node.kind} />
-        <NodeTitle node={node} onRename={actions.renameNode} />
-        <span className="sf-node-kind">{descriptor.signature.split("(")[0]}</span>
+        <NodeTitle node={node} kind={descriptor.signature.split("(")[0]} onRename={actions.renameNode} />
       </div>
       <div className="sf-node-io">
         {frequencyIn ? (
